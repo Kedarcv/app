@@ -1,0 +1,3871 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    android:isSplitRequired="false"
+    package="com.strava"
+    platformBuildVersionCode="36"
+    platformBuildVersionName="16"
+    android:requiredSplitTypes=""
+    android:splitTypes=""
+    android:versionCode="12396916"
+    android:versionName="455.5"
+    android:installLocation="auto"
+    android:compileSdkVersion="36"
+    android:compileSdkVersionCodename="16">
+    <uses-sdk
+        android:minSdkVersion="26"
+        android:targetSdkVersion="35"/>
+    <uses-feature
+        android:name="android.hardware.usb.host"
+        android:required="false"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_VISUAL_USER_SELECTED"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO"/>
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32"/>
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="29"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="com.android.vending.BILLING"/>
+    <uses-permission android:name="android.permission.USE_CREDENTIALS"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.READ_CONTACTS"/>
+    <uses-permission android:name="com.strava.permission.C2D_MESSAGE"/>
+    <uses-permission android:name="android.permission.ACCESS_MEDIA_LOCATION"/>
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID"/>
+    <permission
+        android:name="com.strava.permission.C2D_MESSAGE"
+        android:protectionLevel="signature"/>
+    <queries>
+        <package android:name="com.google.android.apps.maps"/>
+        <package android:name="com.garmin.android.apps.connectmobile"/>
+        <intent>
+            <action android:name="android.intent.action.SENDTO"/>
+            <data android:mimeType="text/plain"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SEND"/>
+            <data android:mimeType="text/plain"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SEND"/>
+            <data android:mimeType="image/*"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SEND_MULTIPLE"/>
+            <data android:mimeType="image/*"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <category android:name="android.intent.category.BROWSABLE"/>
+            <data android:scheme="http"/>
+        </intent>
+        <package android:name="com.google.android.apps.healthdata"/>
+        <intent>
+            <action android:name="android.intent.action.MAIN"/>
+            <category android:name="android.intent.category.APP_EMAIL"/>
+        </intent>
+        <intent>
+            <action android:name="android.media.action.IMAGE_CAPTURE"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.OPEN_DOCUMENT"/>
+            <data android:mimeType="*/*"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.GET_CONTENT"/>
+            <data android:mimeType="*/*"/>
+        </intent>
+        <package android:name="com.facebook.katana"/>
+        <intent>
+            <action android:name="com.android.vending.billing.InAppBillingService.BIND"/>
+        </intent>
+        <intent>
+            <action android:name="android.media.action.VIDEO_CAPTURE"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:scheme="http"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.GET_CONTENT"/>
+        </intent>
+    </queries>
+    <uses-permission android:name="android.permission.health.WRITE_EXERCISE"/>
+    <uses-permission android:name="android.permission.health.WRITE_DISTANCE"/>
+    <uses-permission android:name="android.permission.health.WRITE_TOTAL_CALORIES_BURNED"/>
+    <uses-permission android:name="android.permission.health.READ_WEIGHT"/>
+    <uses-permission android:name="android.permission.DETECT_SCREEN_CAPTURE"/>
+    <uses-permission android:name="android.permission.ACTIVITY_RECOGNITION"/>
+    <uses-permission android:name="android.permission.GET_ACCOUNTS"/>
+    <permission
+        android:name="com.strava.permission.SHARED_IDENTITY"
+        android:protectionLevel="signature"/>
+    <uses-permission
+        android:name="android.permission.BLUETOOTH"
+        android:maxSdkVersion="30"/>
+    <uses-permission
+        android:name="android.permission.BLUETOOTH_ADMIN"
+        android:maxSdkVersion="30"/>
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM"/>
+    <uses-permission
+        android:name="android.permission.BLUETOOTH_SCAN"
+        android:usesPermissionFlags="neverForLocation"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID"/>
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO"/>
+    <uses-feature
+        android:glEsVersion="0x30000"
+        android:required="true"/>
+    <uses-feature
+        android:name="android.hardware.wifi"
+        android:required="false"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <permission
+        android:name="com.strava.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        android:protectionLevel="signature"/>
+    <uses-permission android:name="com.strava.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <uses-permission-sdk-23 android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission-sdk-23 android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <application
+        android:theme="@style/StravaTheme"
+        android:label="@string/app_name"
+        android:icon="@mipmap/ic_launcher_default"
+        android:name="com.strava.StravaApplication"
+        android:exported="false"
+        android:allowBackup="true"
+        android:largeHeap="true"
+        android:supportsRtl="false"
+        android:extractNativeLibs="true"
+        android:fullBackupContent="@xml/backupscheme"
+        android:resizeableActivity="false"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+        android:localeConfig="@xml/locales_config">
+        <provider
+            android:name="androidx.startup.InitializationProvider"
+            android:exported="false"
+            android:authorities="com.strava.androidx-startup">
+            <meta-data
+                android:name="app.rive.runtime.kotlin.RiveInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="io.getstream.chat.android.ui.initializer.ChatUIInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="io.getstream.android.push.permissions.PushPermissionsInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="com.mapbox.maps.loader.MapboxMapsInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="com.mapbox.common.MapboxSDKCommonInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="net.danlew.android.joda.JodaTimeInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="okhttp3.internal.platform.PlatformInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+                android:value="androidx.startup"/>
+        </provider>
+        <meta-data
+            android:name="io.sentry.dsn"
+            android:value="https://34193df503eb4425911e59464c44d0cc@o352714.ingest.sentry.io/4505048748785664"/>
+        <meta-data
+            android:name="android.max_aspect"
+            android:value="2.5"/>
+        <meta-data
+            android:name="com.google.android.gms.version"
+            android:value="@integer/google_play_services_version"/>
+        <meta-data
+            android:name="asset_statements"
+            android:resource="@string/asset_statements"/>
+        <activity
+            android:theme="@style/Strava.Splash"
+            android:name="com.strava.SplashActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:configChanges="keyboardHidden">
+            <meta-data
+                android:name="android.app.shortcuts"
+                android:resource="@xml/shortcuts"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:path=""/>
+                <data android:path="/"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter>
+                <data android:scheme="strava"/>
+                <data android:host=""/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="open"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity-alias
+            android:label="@string/app_name"
+            android:icon="@mipmap/ic_launcher_locallegend"
+            android:name="com.strava.SplashActivityLocalLegendIcon"
+            android:enabled="false"
+            android:exported="true"
+            android:targetActivity="com.strava.SplashActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:label="@string/app_name"
+            android:icon="@mipmap/ic_launcher_xom"
+            android:name="com.strava.SplashActivityXomIcon"
+            android:enabled="false"
+            android:exported="true"
+            android:targetActivity="com.strava.SplashActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:label="@string/app_name"
+            android:icon="@mipmap/ic_launcher_trophy"
+            android:name="com.strava.SplashActivityTrophyIcon"
+            android:enabled="false"
+            android:exported="true"
+            android:targetActivity="com.strava.SplashActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:label="@string/app_name"
+            android:icon="@mipmap/ic_launcher_medal"
+            android:name="com.strava.SplashActivityMedalIcon"
+            android:enabled="false"
+            android:exported="true"
+            android:targetActivity="com.strava.SplashActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:label="@string/app_name"
+            android:icon="@mipmap/ic_launcher_hike"
+            android:name="com.strava.SplashActivityHikingIcon"
+            android:enabled="false"
+            android:exported="true"
+            android:targetActivity="com.strava.SplashActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:label="@string/app_name"
+            android:icon="@mipmap/ic_launcher_ride"
+            android:name="com.strava.SplashActivityCyclingIcon"
+            android:enabled="false"
+            android:exported="true"
+            android:targetActivity="com.strava.SplashActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:label="@string/app_name"
+            android:icon="@mipmap/ic_launcher_run"
+            android:name="com.strava.SplashActivityRunningIcon"
+            android:enabled="false"
+            android:exported="true"
+            android:targetActivity="com.strava.SplashActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:label="@string/app_name"
+            android:icon="@mipmap/ic_launcher_kudos"
+            android:name="com.strava.SplashActivityKudosIcon"
+            android:enabled="false"
+            android:exported="true"
+            android:targetActivity="com.strava.SplashActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:label="@string/app_name"
+            android:icon="@mipmap/ic_launcher_sticker"
+            android:name="com.strava.SplashActivityStickerIcon"
+            android:enabled="false"
+            android:exported="true"
+            android:targetActivity="com.strava.SplashActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:label="@string/app_name"
+            android:icon="@mipmap/ic_launcher_pride"
+            android:name="com.strava.SplashActivityPrideIcon"
+            android:enabled="false"
+            android:exported="true"
+            android:targetActivity="com.strava.SplashActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:label="@string/app_name"
+            android:icon="@mipmap/ic_launcher_road"
+            android:name="com.strava.SplashActivityRoadIcon"
+            android:enabled="false"
+            android:exported="true"
+            android:targetActivity="com.strava.SplashActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:label="@string/app_name"
+            android:icon="@mipmap/ic_launcher_gravel"
+            android:name="com.strava.SplashActivityGravelIcon"
+            android:enabled="false"
+            android:exported="true"
+            android:targetActivity="com.strava.SplashActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:label="@string/app_name"
+            android:icon="@mipmap/ic_launcher_teal"
+            android:name="com.strava.SplashActivityTealIcon"
+            android:enabled="false"
+            android:exported="true"
+            android:targetActivity="com.strava.SplashActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:label="@string/app_name"
+            android:icon="@mipmap/ic_launcher_red"
+            android:name="com.strava.SplashActivityRedIcon"
+            android:enabled="false"
+            android:exported="true"
+            android:targetActivity="com.strava.SplashActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:label="@string/app_name"
+            android:icon="@mipmap/ic_launcher_black"
+            android:name="com.strava.SplashActivityBlackIcon"
+            android:enabled="false"
+            android:exported="true"
+            android:targetActivity="com.strava.SplashActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity
+            android:theme="@style/StravaTheme"
+            android:name="com.strava.view.auth.WelcomeInvitedActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="keyboardHidden"/>
+        <activity
+            android:theme="@style/StravaTheme"
+            android:name="com.strava.view.onboarding.HealthConsentActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="keyboardHidden"/>
+        <activity
+            android:theme="@style/StravaTheme"
+            android:name="com.strava.view.onboarding.ConsentFlowDeviceConnectIntroActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="keyboardHidden"/>
+        <activity
+            android:theme="@style/StravaTheme"
+            android:label="@string/device_onboarding_title"
+            android:name="com.strava.view.onboarding.DeviceConnectActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:configChanges="keyboardHidden">
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="settings"
+                    android:path="/connected-devices-updated"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="settings"
+                    android:pathPattern="/connected-devices-updated/.*"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/StravaTheme"
+            android:name="com.strava.settings.view.email.EmailChangedVerificationActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="keyboardHidden"/>
+        <activity
+            android:name="com.strava.deviceconnect.connect.ThirdPartyConnectActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="keyboardHidden"/>
+        <activity
+            android:name="com.strava.view.clubs.ClubsIntentCatcherActivity"
+            android:exported="true">
+            <intent-filter>
+                <data android:scheme="strava"/>
+                <data android:host="clubs"/>
+                <data android:host="group_events"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:pathPattern="/clubs/..*"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:path="/clubs"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/StravaTheme.DeeplinkLaunchScreen"
+            android:name="com.strava.posts.view.PostsIntentCatcherActivity"
+            android:exported="true"
+            android:noHistory="true">
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="posts"
+                    android:pathPattern="/.*"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:pathPattern="/posts/.*"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/StravaLightboxActivityTheme"
+            android:name="com.strava.posts.view.composer.AthleteAddPostActivity"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize"
+            android:parentActivityName="com.strava.view.bottomnavigation.BottomNavigationActivity"/>
+        <activity
+            android:theme="@style/StravaTheme.DeeplinkLaunchScreen"
+            android:name="com.strava.view.segments.SegmentsIntentCatcherActivity"
+            android:exported="true"
+            android:noHistory="true">
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:pathPrefix="/segments"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter>
+                <data android:scheme="strava"/>
+                <data android:host="segments"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/StravaTheme"
+            android:name="com.strava.view.bottomnavigation.BottomNavigationActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustPan">
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:path="/dashboard"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="dashboard"
+                    android:path=""/>
+                <data
+                    android:scheme="strava"
+                    android:host="dashboardYou"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/StravaPreferenceTheme"
+            android:label="@string/menu_settings"
+            android:name="com.strava.settings.view.SettingsActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:parentActivityName="com.strava.view.bottomnavigation.BottomNavigationActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.NOTIFICATION_PREFERENCES"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:path="/settings"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="settings"
+                    android:path=""/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/StravaPreferenceTheme"
+            android:label="@string/privacy_settings_title_profile_page"
+            android:name="com.strava.settings.view.PrivacySettingProfileActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:pathPrefix="/settings/privacy/profile-page"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="settings"
+                    android:path="/privacy/profile-page"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/StravaPreferenceTheme"
+            android:label="@string/privacy_settings_title_activities"
+            android:name="com.strava.settings.view.PrivacySettingActivitiesActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:path="/settings/privacy/activities"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="settings"
+                    android:path="/privacy/activities"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/StravaPreferenceTheme"
+            android:label="@string/privacy_settings_title_group_activities"
+            android:name="com.strava.settings.view.PrivacySettingGroupedActivitiesActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:path="/settings/privacy/grouped-activities"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="settings"
+                    android:path="/privacy/grouped-activities"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/StravaPreferenceTheme"
+            android:label="@string/privacy_settings_title_flyby"
+            android:name="com.strava.settings.view.PrivacySettingFlybyActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:path="/settings/privacy/flyby"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="settings"
+                    android:path="/privacy/flyby"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/StravaPreferenceTheme"
+            android:label="@string/privacy_settings_local_legends"
+            android:name="com.strava.settings.view.PrivacySettingLocalLegendsActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:path="/settings/privacy/local-legend"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="settings"
+                    android:path="/privacy/local-legend"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/StravaPreferenceTheme"
+            android:label="@string/privacy_settings_title_metro_heatmap"
+            android:name="com.strava.settings.view.MetroHeatmapPreferenceActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:path="/settings/privacy/metro-heatmap"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="settings"
+                    android:path="/privacy/metro-heatmap"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:label="@string/preference_feed_ordering_title"
+            android:name="com.strava.settings.view.FeedOrderingSettingsActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:path="/settings/feed-ordering"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="settings"
+                    android:path="/feed-ordering"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/StravaPreferenceTheme"
+            android:label="@string/consent_settings_data_permissions"
+            android:name="com.strava.settings.view.HealthDataSettingsActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:path="/settings/data-permissions"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="settings"
+                    android:path="/data-permissions"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/StravaPreferenceTheme"
+            android:label="@string/consent_settings_email_notifications"
+            android:name="com.strava.settings.view.EmailPromotionSettingsActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:path="/settings/email-notifications"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="settings"
+                    android:path="/email-notifications"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/StravaPreferenceTheme"
+            android:label="@string/pref_third_party_apps_sub_title"
+            android:name="com.strava.view.connect.ThirdPartySettingsActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:path="/settings/connected-apps"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="settings"
+                    android:path="/connected-apps"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/StravaPreferenceTheme"
+            android:label="@string/pref_change_password_title"
+            android:name="com.strava.settings.view.password.PasswordChangeActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:path="/settings/change-password"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="settings"
+                    android:path="/change-password"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:label="@string/sponsored_opt_out_activity_title"
+            android:name="com.strava.settings.view.PartnerIntegrationOptOutActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:pathPattern="/settings/sponsored-partners/opt-out/.*"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="settings"
+                    android:pathPattern="/sponsored-partners/opt-out/.*"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:label="@string/sponsored_partners_activity_title_v2"
+            android:name="com.strava.settings.view.PartnerIntegrationsActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:path="/settings/sponsored-partners"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="settings"
+                    android:path="/sponsored-partners"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/StravaPreferenceTheme"
+            android:label="@string/preferences_display_settings"
+            android:name="com.strava.settings.view.DisplayPreferenceActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/StravaPreferenceTheme"
+            android:label="@string/preferences_push_notifications_title"
+            android:name="com.strava.settings.view.PushNotificationSettingsActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/StravaPreferenceTheme"
+            android:label="@string/athlete_list_contacts_title"
+            android:name="com.strava.settings.view.ContactsSyncPreferenceActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/StravaPreferenceTheme"
+            android:label="@string/settings_legal_about_title"
+            android:name="com.strava.settings.view.LegalPreferenceActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/StravaPreferenceTheme"
+            android:label="@string/preference_about_title"
+            android:name="com.strava.settings.view.AboutSettingsActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/StravaPreferenceTheme"
+            android:label="@string/default_maps_title"
+            android:name="com.strava.settings.view.defaultmaps.DefaultMapsPreferenceActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.facebook.CustomTabActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="fb284597785309"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="fbconnect"
+                    android:host="cct.com.strava"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/com_facebook_activity_theme"
+            android:label="@string/app_name"
+            android:name="com.facebook.FacebookActivity"
+            android:configChanges="screenSize|screenLayout|orientation|keyboardHidden|keyboard"/>
+        <activity
+            android:name="com.strava.view.ImageViewActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="keyboardHidden"/>
+        <activity
+            android:name="com.strava.profile.view.ProfileModularActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustPan"
+            android:parentActivityName="com.strava.view.bottomnavigation.BottomNavigationActivity"/>
+        <activity
+            android:name="com.strava.view.athletes.AthletesIntentCatcherActivity"
+            android:exported="true">
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="athletes"
+                    android:pathPattern="/.*"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:pathPrefix="/athletes/"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:pathPrefix="/athlete/"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="athlete"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="pros"
+                    android:pathPattern="/.*"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:pathPrefix="/pros/"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/Theme.MaterialComponents.Light.Dialog.Alert"
+            android:name="com.strava.view.onboarding.DeviceConnectIntentCatcherActivity"
+            android:exported="true">
+            <intent-filter android:autoVerify="true">
+                <data
+                    android:scheme="strava"
+                    android:host="settings"
+                    android:path="/connected-devices"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <data
+                    android:scheme="strava"
+                    android:host="settings"
+                    android:pathPattern="/connected-devices/.*"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/StravaTheme.BottomSheetHost"
+            android:name="com.strava.view.activities.ShareIntentCatcherActivity"/>
+        <activity
+            android:theme="@style/StravaTheme.DeeplinkLaunchScreen"
+            android:name="com.strava.view.activities.TextShareCatcherActivity"
+            android:exported="true"
+            android:noHistory="true">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="text/plain"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/StravaTheme.DeeplinkLaunchScreen"
+            android:name="com.strava.view.activities.ImageShareCatcherActivity"
+            android:exported="true"
+            android:noHistory="true">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/*"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND_MULTIPLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/*"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.strava.view.activities.ActivitiesIntentCatcherActivity"
+            android:exported="true">
+            <intent-filter>
+                <data android:scheme="strava"/>
+                <data android:host="activities"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:pathPrefix="/activities"/>
+                <data android:pathPrefix="/rides"/>
+                <data android:pathPrefix="/runs"/>
+                <data android:pathPrefix="/walks"/>
+                <data android:pathPrefix="/hikes"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.strava.view.superuser.SuperUserToolsActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="keyboardHidden"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:name="com.strava.view.connect.GarminConnectActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="https"/>
+                <data android:host="www.strava.com"/>
+                <data android:pathPattern="/o_auth/garmin/mobile_connected"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.strava.view.connect.FitbitConnectActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/StravaTheme.DeeplinkLaunchScreen"
+            android:name="com.strava.util.RecordingIntentCatcherActivity"
+            android:exported="true"
+            android:noHistory="true">
+            <intent-filter>
+                <action android:name="android.nfc.action.NDEF_DISCOVERED"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data
+                    android:scheme="http"
+                    android:host="strava.com"
+                    android:pathPrefix="/nfc"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.RUN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data
+                    android:scheme="http"
+                    android:host="strava.com"
+                    android:pathPrefix="/nfc"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.strava.intent.action.FINISH"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data
+                    android:scheme="http"
+                    android:host="strava.com"
+                    android:pathPrefix="/nfc"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="vnd.google.fitness.TRACK"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.google.fitness.activity/biking"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="vnd.google.fitness.TRACK"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.google.fitness.activity/running"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="vnd.google.fitness.TRACK"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.google.fitness.activity/other"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.strava.settings.view.HuevoDePascua"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.forceupdate.ForceUpdatePopupActivity"
+            android:screenOrientation="portrait"/>
+        <service
+            android:name="com.strava.service.LiveTrackingSettingsUpdateService"
+            android:exported="false"/>
+        <receiver
+            android:name="com.strava.recording.RecoverActivityReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="com.google.assistant.appactions.widgets.pinappwidget.PinAppWidgetBroadcastReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.assistant.appactions.widgets.COMPLETE_PIN_APP_WIDGET"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.google.android.assistant.appactions.widgets.COMPLETE_PIN_APP_WIDGET"/>
+            </intent-filter>
+        </receiver>
+        <service
+            android:name="com.google.assistant.appactions.widgets.pinappwidget.PinAppWidgetService"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.google.assistant.appactions.widgets.PIN_APP_WIDGET"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.google.android.assistant.appactions.widgets.PIN_APP_WIDGET"/>
+            </intent-filter>
+        </service>
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyD2iGS6D2lDeV20_GL1vk468fuWegxS2KE"/>
+        <meta-data
+            android:name="com.facebook.sdk.ApplicationId"
+            android:value="fb284597785309"/>
+        <meta-data
+            android:name="com.facebook.sdk.ClientToken"
+            android:value="c55a02817e5c60651c81a82f5220b95a"/>
+        <meta-data
+            android:name="com.facebook.sdk.AutoLogAppEventsEnabled"
+            android:value="false"/>
+        <meta-data
+            android:name="firebase_analytics_collection_enabled"
+            android:value="false"/>
+        <meta-data
+            android:name="google_analytics_default_allow_analytics_storage"
+            android:value="false"/>
+        <meta-data
+            android:name="google_analytics_default_allow_ad_storage"
+            android:value="false"/>
+        <meta-data
+            android:name="google_analytics_default_allow_ad_user_data"
+            android:value="false"/>
+        <meta-data
+            android:name="google_analytics_default_allow_ad_personalization_signals"
+            android:value="false"/>
+        <receiver
+            android:name="com.strava.widget.providers.StravaAppWidgetProvider"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.strava.widget.refresh"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.strava.widget.startRecording"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.strava.recording.recordingStatsChangeAction"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.strava.recording.recordingStateChangeAction"/>
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/strava_appwidget_info"/>
+        </receiver>
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:exported="false"
+            android:authorities="@string/export_fileprovider_name"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_provider_paths"/>
+        </provider>
+        <provider
+            android:name="com.strava.profiling.StravaPerfProvider"
+            android:exported="false"
+            android:authorities="@string/perf_provider_authority"/>
+        <service
+            android:name="com.strava.WearMessageListener"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.google.android.gms.wearable.MESSAGE_RECEIVED"/>
+                <data
+                    android:scheme="wear"
+                    android:host="*"
+                    android:pathPrefix="/token_request"/>
+            </intent-filter>
+        </service>
+        <activity
+            android:name="com.strava.view.activities.BranchIntentCatcherActivity"
+            android:exported="true"
+            android:noHistory="true">
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="strava.app.link"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/StravaTheme.DeeplinkLaunchScreen"
+            android:name="com.strava.notifications.NotificationExternalIntentDispatcher"
+            android:exported="true">
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="external"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.strava.healthconnect.HealthConnectPermissionsActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="androidx.health.ACTION_SHOW_PERMISSIONS_RATIONALE"/>
+            </intent-filter>
+        </activity>
+        <activity-alias
+            android:name="com.strava.healthconnect.ViewPermissionUsageActivity"
+            android:permission="android.permission.START_VIEW_PERMISSION_USAGE"
+            android:exported="true"
+            android:targetActivity="com.strava.healthconnect.HealthConnectPermissionsActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW_PERMISSION_USAGE"/>
+                <category android:name="android.intent.category.HEALTH_PERMISSIONS"/>
+            </intent-filter>
+        </activity-alias>
+        <activity android:name="com.strava.healthconnect.HealthConnectEducationActivity"/>
+        <activity
+            android:theme="@style/StravaTheme"
+            android:name="com.strava.workout.detail.generic.GenericWorkoutViewActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="keyboardHidden"/>
+        <activity
+            android:name="com.strava.activitydetail.view.ActivityDescriptionActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.activitydetail.crop.ActivityCropActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.activitydetail.medialist.ActivityMediaListActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.activitydetail.view.kudos.KudoListActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.activitydetail.streamcorrection.StreamCorrectionActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.activitydetail.view.MatchedActivitiesActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.activitydetail.power.ui.ActivityPowerCurveActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.activitydetail.universal.AdpActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.activitydetail.results.ActivityResultsActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.activitysave.ui.SaveActivity"
+            android:exported="false"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="save-screen"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/StravaTheme.Translucent"
+            android:name="com.strava.activitysave.quickedit.view.QuickEditActivity"
+            android:exported="false"
+            android:screenOrientation="behind"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:name="com.strava.activitysave.quickeditsettings.QuickEditSettingsActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/StravaTheme.Translucent"
+            android:name="com.strava.activitysave.postupload.PostUploadActivity"
+            android:exported="false"
+            android:screenOrientation="behind"/>
+        <activity
+            android:name="com.strava.activitycalendar.ActivityCalendarActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/StravaTheme"
+            android:name="com.strava.ageassurance.AgeConflictActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"/>
+        <activity android:name="com.strava.challenges.su.ChallengeCompletionAdminActivity"/>
+        <activity
+            android:theme="@style/StravaTheme.TranslucentDimmed"
+            android:label="@string/empty_string"
+            android:name="com.strava.challenges.activitylist.ChallengeActivityListActivity"
+            android:exported="true"
+            android:screenOrientation="unspecified">
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="challenges"
+                    android:path="/activity-list"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/StravaTheme.Translucent"
+            android:label=""
+            android:name="com.strava.challenges.ChallengeCelebrationActivity"
+            android:exported="true"
+            android:screenOrientation="unspecified">
+            <intent-filter>
+                <data
+                    android:scheme="action"
+                    android:host="challenges"
+                    android:path="/challenge-celebration"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.strava.challenges.participants.ChallengeParticipantsListActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.challenges.ChallengeTermsActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/StravaTheme.DeeplinkLaunchScreen"
+            android:name="com.strava.challenges.intent.ChallengeIntentCatcherActivity"
+            android:exported="true"
+            android:noHistory="true">
+            <intent-filter>
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:pathPattern="/challenges/.*"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="challenges"
+                    android:pathPattern="/.*"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:path="/challenges"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="challenges"
+                    android:path=""/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.strava.challenges.ChallengeIndividualModularActivity"
+            android:screenOrientation="portrait"
+            android:parentActivityName="com.strava.challenges.intent.ChallengeIntentCatcherActivity"/>
+        <activity
+            android:name="com.strava.challenges.challengedetail.ChallengeDetailActivity"
+            android:screenOrientation="portrait"
+            android:parentActivityName="com.strava.challenges.intent.ChallengeIntentCatcherActivity"/>
+        <activity
+            android:theme="@style/StravaTheme.DeeplinkLaunchScreen"
+            android:name="com.strava.chats.ChatIntentCatcherActivity"
+            android:exported="true">
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:pathPrefix="/chats"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="chats"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/ChatActivityTheme"
+            android:label="@string/actionbar_next"
+            android:name="com.strava.chats.ChatActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/ChatActivityTheme"
+            android:label="@string/chat_list_activity_title"
+            android:name="com.strava.chats.chatlist.ChatListActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="text/plain"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:label="@string/chat_settings_activity_direct_message_title"
+            android:name="com.strava.chats.settings.ChatSettingsActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:label="@string/chat_rename_channel_title"
+            android:name="com.strava.chats.rename.RenameChannelActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/ChatActivityTheme"
+            android:name="com.strava.chats.clubchannels.presentation.CreateClubChannelActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.clubs.groupevents.GroupEventAttendeeListActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/StravaMaterialInputs"
+            android:name="com.strava.clubs.groupevents.GroupEventEditActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.clubs.members.ClubMembersActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:label="@string/club_detail_title"
+            android:name="com.strava.clubs.detail.ClubDetailModularActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:label="@string/club_posts"
+            android:name="com.strava.clubs.posts.view.PostFeedModularActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:label="@string/group_event_title"
+            android:name="com.strava.clubs.groupevents.detail.LegacyGroupEventDetailActivity"
+            android:screenOrientation="portrait"/>
+        <activity android:name="com.strava.clubs.groupevents.detailv2.view.EventDetailActivity"/>
+        <activity
+            android:name="com.strava.clubs.feed.ClubFeedActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:label="@string/clubs_search_title"
+            android:name="com.strava.clubs.search.ClubsSearchActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.clubs.leaderboard.ClubLeaderboardActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:label="@string/club_info_title"
+            android:name="com.strava.clubs.information.ClubInformationActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:label="@string/club_settings_title"
+            android:name="com.strava.clubs.settings.ClubSettingsActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:label="@string/create_club_title"
+            android:name="com.strava.clubs.create.CreateClubActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.clubs.create.view.EditClubActivity"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:name="com.strava.clubs.groupevents.view.EventHistoryActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.clubs.groupevents.EventInsightsActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.clubs.groupevents.ui.EventAttendeesActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.clubs.groupevents.create.view.EventCreateEditActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.clubs.groupevents.list.EventListActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.clubs.waivers.view.WaiverListActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.clubs.waivers.view.CreateWaiverActivity"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:name="com.strava.clubs.waivers.view.WaiverSigningActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.clubs.waivers.view.WaiverDetailActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.clubs.waivers.view.WaiverSignaturesListActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.clubs.groupevents.search.view.EventSearchActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.clubs.groupevents.search.view.EventFiltersActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.posts.view.PostKudosListActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.posts.view.SingleAthletePostsActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/StravaLightboxActivityTheme"
+            android:label=""
+            android:name="com.strava.posts.view.postdetailv2.PostDetailActivityV2"/>
+        <activity
+            android:theme="@style/StravaLightboxActivityTheme"
+            android:name="com.strava.posts.view.composer.ClubAddPostActivity"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:name="com.strava.posts.medialist.PostMediaListActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:label="@string/comments_activity_title"
+            android:name="com.strava.comments.CommentsActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/StravaTheme.BottomSheetHost"
+            android:name="com.strava.comments.reactions.CommentReactionsModalActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/StravaTheme.DeeplinkLaunchScreen"
+            android:name="com.strava.comments.CommentsIntentCatcherActivity"
+            android:exported="true">
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:pathPrefix="/comments"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="comments"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.strava.comments.activitycomments.ActivityCommentsActivity"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize|stateHidden"
+            android:parentActivityName="com.strava.activitydetail.view.ActivityDetailModularActivity"/>
+        <activity
+            android:theme="@style/StravaTheme.BottomSheetHost"
+            android:name="com.strava.comments.ugcalert.UgcAlertActivity"
+            android:exported="true">
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="ugc-alert"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.strava.onboarding.ftuef.ui.OnboardingActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/Theme.MaterialComponents.Light.Dialog.Alert"
+            android:name="com.strava.onboarding.view.CompleteProfileIntentCatcherActivity"
+            android:exported="true"
+            android:noHistory="true">
+            <intent-filter>
+                <data android:scheme="strava"/>
+                <data android:host="second_mile"/>
+                <data android:pathPrefix="/complete_profile"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/StravaTheme.DeeplinkLaunchScreen"
+            android:name="com.strava.onboarding.OnboardingIntentCatcherActivity"
+            android:exported="true"
+            android:noHistory="true">
+            <intent-filter>
+                <data android:scheme="strava"/>
+                <data android:host="onboarding"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <service
+            android:name="com.strava.onboarding.service.OnboardingService"
+            android:permission="android.permission.BIND_JOB_SERVICE"
+            android:exported="true"/>
+        <activity
+            android:label="@string/combined_clubs_and_athlete_search_title"
+            android:name="com.strava.communitysearch.view.invite.ClubsAndAthleteSearchActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.communitysearch.view.athletesearch.AthleteSearchActivity"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize|stateHidden"/>
+        <activity
+            android:label="@string/recent_searches_detail_title"
+            android:name="com.strava.communitysearch.view.search.RecentSearchesActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/StravaTheme.DeeplinkLaunchScreen"
+            android:name="com.strava.recordingui.legacy.RecordShortcutIntentCatcher"
+            android:exported="true"
+            android:noHistory="true">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="strava"
+                    android:host="record_shortcut"
+                    android:path=""/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.strava.recordingui.RecordIntentCatcherActivity"
+            android:exported="true">
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="record"
+                    android:path=""/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/StravaTheme"
+            android:name="com.strava.recordingui.RecordingScreenActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="keyboardHidden"
+            android:parentActivityName="com.strava.view.bottomnavigation.BottomNavigationActivity"/>
+        <activity
+            android:theme="@style/StravaPreferenceTheme"
+            android:name="com.strava.recordingui.settings.SensorSettingsActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="record"
+                    android:path="/settings/sensors"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/StravaPreferenceTheme"
+            android:name="com.strava.recordingui.settings.RecordSettingsActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/StravaPreferenceTheme"
+            android:label="@string/settings_auto_pause"
+            android:name="com.strava.recordingui.settings.AutoPauseSettingsActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/StravaPreferenceTheme"
+            android:label="@string/settings_audio_cues"
+            android:name="com.strava.recordingui.settings.AudioCuesSettingsActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/StravaPreferenceTheme"
+            android:label="@string/settings_screen_display"
+            android:name="com.strava.recordingui.settings.ScreenDisplaySettingsActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/StravaPreferenceTheme"
+            android:label="@string/settings_live_segments_v2"
+            android:name="com.strava.recordingui.settings.sensors.LiveSegmentSettingsActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/StravaPreferenceTheme"
+            android:label="@string/live_tracking_add_contacts"
+            android:name="com.strava.recordingui.legacy.beacon.BeaconContactSelectionActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/StravaPreferenceTheme"
+            android:name="com.strava.recordingui.legacy.beacon.LiveTrackingPreferencesActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:path="/beacon/settings"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="beacon"
+                    android:path="/settings"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/StravaTheme.ActivityDialog"
+            android:name="com.strava.recordingui.legacy.UnsyncedActivitiesActivity"
+            android:exported="true"
+            android:screenOrientation="unspecified">
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="unsynced-activities"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/StravaPreferenceTheme"
+            android:label="@string/privacy_settings_title"
+            android:name="com.strava.settings.view.PrivacyCenterActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:parentActivityName="com.strava.settings.view.SettingsActivity">
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:path="/settings/privacy"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="settings"
+                    android:path="/privacy"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/StravaPreferenceTheme"
+            android:name="com.strava.settings.view.NotificationSettingsActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="notification-settings"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:label="@string/hide_by_address_title"
+            android:name="com.strava.settings.view.privacyzones.PrivacyZonesActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:parentActivityName="com.strava.settings.view.PrivacyCenterActivity">
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:path="/settings/privacy/zones"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="settings"
+                    android:path="/privacy/zones"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:label="@string/hide_by_address_title"
+            android:name="com.strava.settings.view.privacyzones.AddPrivacyZoneActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:parentActivityName="com.strava.settings.view.privacyzones.PrivacyZonesActivity">
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="settings"
+                    android:path="/privacy/zones/add"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:label="@string/map_visibility_title"
+            android:name="com.strava.settings.view.privacyzones.HideStartEndSelectionActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:parentActivityName="com.strava.settings.view.PrivacyCenterActivity">
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="settings"
+                    android:path="/privacy/maps"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:label="@string/hide_any_start_end_title_v2"
+            android:name="com.strava.settings.view.privacyzones.HideStartEndDistanceActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:parentActivityName="com.strava.settings.view.privacyzones.HideStartEndSelectionActivity">
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="settings"
+                    android:path="/privacy/maps/distance"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:label="@string/hide_entire_map_title"
+            android:name="com.strava.settings.view.privacyzones.HideEntireMapActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/StravaPreferenceTheme"
+            android:label="@string/privacy_settings_mentions"
+            android:name="com.strava.settings.view.PrivacySettingMentionsActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:path="/settings/privacy/mentions"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="settings"
+                    android:path="/privacy/mentions"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/StravaPreferenceTheme"
+            android:label="@string/privacy_setting_messaging_title"
+            android:name="com.strava.settings.view.messaging.MessagingSettingsActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:path="/settings/privacy/messaging"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="settings"
+                    android:path="/privacy/messaging"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/StravaPreferenceTheme"
+            android:label="@string/stat_visibility_title"
+            android:name="com.strava.settings.view.statprivacy.StatPrivacyActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:label="@string/preference_support_title"
+            android:name="com.strava.settings.support.TicketDeflectionActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:label="@string/hide_local_start_end_title_v2"
+            android:name="com.strava.settings.view.privacyzones.LocalHideStartEndActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/StravaTheme"
+            android:label="@string/past_activities_editor_title"
+            android:name="com.strava.settings.view.pastactivityeditor.PastActivitiesEditorActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/StravaTheme"
+            android:label="@string/blocked_athletes_preference_title"
+            android:name="com.strava.settings.view.blocking.BlockedAthletesActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:label="@string/weather_title"
+            android:name="com.strava.settings.view.weather.AboutWeatherActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="settings"
+                    android:path="/weather-visibility"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/StravaTheme"
+            android:name="com.strava.settings.view.email.EmailConfirmationActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:configChanges="keyboardHidden">
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:pathPrefix="/email_verification"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="email_verification"
+                    android:pathPrefix=""/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.strava.settings.view.email.v2.EmailChangeV2Activity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:path="/settings/change-email"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="settings"
+                    android:path="/change-email"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.strava.settings.view.phone.PhoneNumberActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="settings"
+                    android:path="/phone_number"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.strava.settings.view.otp.SwitchToOtpActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="settings"
+                    android:path="/opt_in_to_otp"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/StravaPreferenceTheme"
+            android:label="@string/privacy_settings_personal_information_title"
+            android:name="com.strava.settings.view.personalinformation.PersonalInformationShareActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/StravaPreferenceTheme"
+            android:label="@string/challenge_participation_title"
+            android:name="com.strava.settings.view.challenges.ChallengeParticipationActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.settings.view.appearance.AppearanceActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:path="/settings/appearance"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="settings"
+                    android:path="/appearance"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/StravaTheme.BottomSheetHost"
+            android:name="com.strava.feed.view.AthleteRelationshipModalActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data
+                    android:scheme="strava"
+                    android:host="super-follows"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/StravaTheme.BottomSheetHost"
+            android:name="com.strava.feed.view.modal.GroupedActivitiesModalActivity"
+            android:screenOrientation="unspecified"/>
+        <activity
+            android:name="com.strava.notificationsui.NotificationListActivity"
+            android:exported="false"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:scheme="strava"/>
+                <data android:host="notifications"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.strava.profile.view.AthleteConnectionsActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.profile.view.AthleteStatsActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.profile.medialist.AthleteMediaListActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.profile.report.ReportProfileActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.profile.view.SingleAthleteFeedActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.profile.ProfileEditActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:configChanges="orientation|keyboardHidden"
+            android:windowSoftInputMode="adjustResize|stateHidden">
+            <intent-filter>
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:path="/settings/profile"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="settings"
+                    android:path="/profile"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.strava.athleteworkouts.AthleteWorkoutsActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="workouts"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <provider
+            android:name="com.strava.authorization.sharedidentity.StravaIdentityProvider"
+            android:readPermission="com.strava.permission.SHARED_IDENTITY"
+            android:exported="true"
+            android:authorities="com.strava.identity"/>
+        <activity
+            android:theme="@style/StravaTheme"
+            android:name="com.strava.authorization.view.welcomeCarouselActivity.WelcomeCarouselActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.authorization.oauth.OauthIntentCatcherActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:path="/oauth/mobile/authorize"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:pathPattern="/login/link"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="login"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="signup"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.strava.authorization.oauth.OAuthActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.authorization.loginorsignup.LogInOrSignUpActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:name="com.strava.authorization.otp.OtpAndPasswordAuthActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:theme="@style/StravaTheme.BottomSheetHost"
+            android:name="com.strava.authorization.facebook.deprecation.FacebookDeprecationModalActivity"
+            android:exported="true">
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="facebook"
+                    android:path="/deprecation"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.strava.authorization.facebook.deprecation.login.FacebookDeprecationLoginActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="facebook"
+                    android:path="/deprecation/login"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.strava.authorization.facebook.deprecation.confirmemail.FacebookDeprecationConfirmEmailActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.authorization.facebook.deprecation.changeemail.FacebookDeprecationChangeEmailActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.bestefforts.ui.history.BestEffortsHistoryActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.bestefforts.ui.details.BestEffortsDetailsActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:label="@string/bottom_navigation_tab_training"
+            android:name="com.strava.fitness.FitnessActivity"
+            android:screenOrientation="portrait"
+            android:parentActivityName="com.strava.fitness.view.bottomnavigation.BottomNavigationActivity"/>
+        <activity
+            android:theme="@style/StravaTheme.TranslucentDimmed"
+            android:label="@string/empty_string"
+            android:name="com.strava.fitness.modal.FitnessActivityListActivity"
+            android:screenOrientation="unspecified"/>
+        <activity
+            android:name="com.strava.fitness.progress.analysis.ProgressAnalysisActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/StravaTheme.FlyoverModal"
+            android:name="com.strava.flyover.FlyoverActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/StravaTheme.DeeplinkLaunchScreen"
+            android:name="com.strava.flyover.injection.FlyoverIntentCatcherActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="flyover"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <receiver
+            android:name="com.strava.widget.glance.receiver.DetailedGoalWidgetReceiver"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/detailed_goal_widget_info"/>
+        </receiver>
+        <receiver
+            android:name="com.strava.widget.glance.receiver.GoalWidgetReceiver"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/goal_widget_info"/>
+        </receiver>
+        <receiver
+            android:name="com.strava.widget.glance.receiver.StreaksSnapshotWidgetReceiver"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/streaks_snapshot_widget_info"/>
+        </receiver>
+        <activity
+            android:label="@string/select_widget_goal"
+            android:name="com.strava.widget.glance.configuration.GoalWidgetConfigurationActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data
+                    android:scheme="strava"
+                    android:host="widget"
+                    android:path="/config"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:label="@string/select_widget_goal"
+            android:name="com.strava.widget.glance.configuration.DetailedGoalWidgetConfigurationActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data
+                    android:scheme="strava"
+                    android:host="widget"
+                    android:path="/config-detailed"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.strava.widget.superuser.GoalsWidgetSuperUserActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:label="@string/add_goal_screen_title"
+            android:name="com.strava.goals.add.AddGoalActivity"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustPan"/>
+        <activity
+            android:label="@string/goals_list_title"
+            android:name="com.strava.goals.list.GoalListActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:label="@string/goals_edit_goal"
+            android:name="com.strava.goals.edit.EditGoalActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/StravaTheme.BottomSheetHost"
+            android:name="com.strava.goals.edit.GoalsBottomSheetActivity"/>
+        <activity
+            android:theme="@style/StravaTheme.DeeplinkLaunchScreen"
+            android:name="com.strava.groups.GroupsIntentCatcherActivity"
+            android:exported="true"
+            android:noHistory="true">
+            <intent-filter>
+                <data android:scheme="strava"/>
+                <data android:host="groups"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.strava.mapstab.ftux.PoiFtuxActivity"
+            android:exported="false"/>
+        <activity
+            android:name="com.strava.mapstab.ftux.RouteBuilderFtuxActivity"
+            android:exported="false"/>
+        <activity
+            android:name="com.strava.mapstab.ftux.SurfaceTypeFtuxActivity"
+            android:exported="false"/>
+        <activity
+            android:name="com.strava.routebuilder.RouteBuilderActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.routeslistsaved.SavedRoutesActivity"
+            android:exported="false"/>
+        <activity
+            android:name="com.strava.superuser.metering.ManageMeteringActivity"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:name="com.strava.superuser.AnalyticsCacheActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="keyboardHidden"/>
+        <activity
+            android:name="com.strava.superuser.DebugToolsSettingsActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="keyboardHidden"/>
+        <activity
+            android:name="com.strava.superuser.ChangeLanguageActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="keyboardHidden"/>
+        <activity
+            android:theme="@style/StravaTheme.BottomSheetHost"
+            android:name="com.strava.superuser.subscription.ToggleSubscriptionFragmentActivity"
+            android:screenOrientation="unspecified"/>
+        <activity
+            android:theme="@style/StravaTheme.TranslucentDimmed"
+            android:name="com.strava.routing.utils.MapCacheClearingActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="strava"
+                    android:host="clear_map_cache"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.strava.routing.deeplinks.intentHandling.RoutesIntentCatcherActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="strava"
+                    android:host="routing"
+                    android:pathPattern="/suggested_routes/.*"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="strava"
+                    android:host="routing"
+                    android:pathPrefix="/suggested"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="strava"
+                    android:host="routing"
+                    android:path="/ephemeral"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="strava"
+                    android:host="routing"
+                    android:path="/edit"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="strava"
+                    android:host="routing"
+                    android:path="/saved"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:pathPrefix="/routes"/>
+            </intent-filter>
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="routes"
+                    android:pathPattern="/.*"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="maps"
+                    android:pathPattern="/.*"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:label="@string/route_builder_save_route"
+            android:name="com.strava.routing.save.legacy.RouteSaveActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:name="com.strava.routing.legacy.oldRoutesList.RouteListActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="routes"
+                    android:path=""/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.strava.routing.legacy.oldRoutesList.LegacyRouteDetailActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:parentActivityName="com.strava.routing.legacy.oldRoutesList.RouteListActivity"/>
+        <activity
+            android:name="com.strava.routing.mediaList.RouteMediaListActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.segments.SegmentActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="keyboardHidden"/>
+        <activity
+            android:name="com.strava.segments.SegmentMapActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.segments.trendline.SegmentEffortTrendLineActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.segments.efforts.SegmentEffortsActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="keyboardHidden"/>
+        <activity
+            android:name="com.strava.segments.leaderboards.LeaderboardsActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:label="@string/local_legend_title"
+            android:name="com.strava.segments.locallegends.LocalLegendsActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:label="@string/segments_lists_title"
+            android:name="com.strava.segments.segmentslists.SegmentsListsActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <data
+                    android:scheme="strava"
+                    android:host="segmentslists"
+                    android:path="/"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.strava.traininglog.ui.TrainingLogActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="training"
+                    android:pathPrefix="/log"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/StravaTheme.TranslucentWithoutStatusBar"
+            android:name="com.strava.subscriptionsui.screens.studentplan.StudentPlanDialogFragmentActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data
+                    android:scheme="strava"
+                    android:host="student_plan"
+                    android:path="/dialog"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.strava.subscriptionsui.screens.studentplan.StudentPlanActivity"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/StravaTheme.DeeplinkLaunchScreen"
+            android:name="com.strava.subscriptionsui.SubscriptionIntentDispatcher"
+            android:exported="true"
+            android:noHistory="true">
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="premium"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="subscription"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter>
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:pathPrefix="/premium"/>
+                <data android:pathPrefix="/subscription/checkout"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:label="@string/current_subscription"
+            android:name="com.strava.subscriptionsui.screens.management.SubscriptionManagementActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.subscriptionsui.screens.superuser.rive.SubscriptionsRiveSuperUserActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.subscriptionsui.screens.checkout.CheckoutActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:label="@string/checkout_cart_title"
+            android:name="com.strava.subscriptionsui.screens.checkout.cart.CheckoutCartActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/StravaTheme.BottomSheetHost"
+            android:label="@string/preview_hub_title"
+            android:name="com.strava.subscriptionsui.screens.preview.welcome.SubPreviewWelcomeSheetFragmentActivity"
+            android:screenOrientation="unspecified"/>
+        <activity
+            android:label="@string/preview_hub_title"
+            android:name="com.strava.subscriptionsui.screens.preview.hub.SubPreviewHubActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:label="@string/sub_overview_screen_title"
+            android:name="com.strava.subscriptionsui.screens.overview.SubscriptionOverviewActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/StravaTheme.TranslucentStatusBar"
+            android:name="com.strava.subscriptionsui.screens.trialeducation.hub.TrialEducationHubActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/StravaTheme.TranslucentStatusBar"
+            android:name="com.strava.subscriptionsui.screens.trialeducation.pager.TrialEducationPagerActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:label="@string/cancel_subscription"
+            android:name="com.strava.subscriptionsui.screens.cancellation.SubscriptionCancellationActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:label="@string/custom_app_icons_toolbar_title"
+            android:name="com.strava.subscriptionsui.screens.customappicons.CustomAppIconsActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.subscriptionsui.screens.crossgrading.CrossgradingPromotionActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.subscriptionsui.screens.deviceconnect.DeviceConnectUpsellActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.subscriptionsui.screens.checkout.unified.UnifiedCheckoutActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.subscriptionsui.screens.postcheckout.UnifiedPostCheckoutActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.subscriptionsui.screens.superuser.SubscriptionSuperUserToolsActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.subscriptionsui.screens.superuser.subscriptiondetail.SubscriptionDetailSuperUserActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.subscriptionsui.screens.interstitial.runna.RunnaInterstitialPromotionActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data
+                    android:scheme="strava"
+                    android:host="runna"
+                    android:path="/interstitial"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/StravaTheme.TranslucentStatusBar"
+            android:name="com.strava.insights.view.InsightsActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:theme="@style/StravaTheme.DeeplinkLaunchScreen"
+            android:name="com.strava.insights.view.InsightsIntentCatcherActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden">
+            <intent-filter>
+                <data android:scheme="strava"/>
+                <data android:host="training"/>
+                <data android:path="/relative-effort"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.strava.performancepredictions.PerformancePredictionsActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.powerprofile.PowerProfileActivity"
+            android:exported="true">
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="power-profile"
+                    android:pathPrefix="/log"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.strava.trainingzones.intent.TrainingZonesIntentCatcherActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="strava"
+                    android:host="settings"
+                    android:path="/training_zones"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.strava.trainingzones.TrainingZonesSummaryActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.zendesk.ZendeskArticleLaunchingActivity"
+            android:exported="true"
+            android:noHistory="true">
+            <intent-filter>
+                <action android:name="com.strava.help.VIEW_ARTICLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="support"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/ZendeskStravaTheme"
+            android:label="@string/support_activity_title"
+            android:name="zendesk.support.guide.HelpCenterActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:theme="@style/ZendeskStravaTheme"
+            android:label="@string/zs_view_article_loading_title"
+            android:name="zendesk.support.guide.ViewArticleActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation"/>
+        <activity
+            android:theme="@style/ZendeskStravaTheme"
+            android:name="zendesk.support.request.RequestActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:theme="@style/ZendeskStravaTheme"
+            android:label="@string/request_list_activity_title"
+            android:name="zendesk.support.requestlist.RequestListActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.map.tools.MapSettingsActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/StravaTheme"
+            android:name="com.strava.mapplayground.MapPlaygroundActivity"
+            android:exported="true"
+            android:screenOrientation="unspecified">
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="map-playground"
+                    android:pathPattern="/.*"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.strava.placesearch.search.PlaceSearchActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.placesearch.coordinatepicker.CoordinatePickerActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.routedetail.RouteDetailIntentCatcherActivity"
+            android:exported="true">
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="standalone-route"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.strava.routedetail.RouteDetailActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.reporting.ReportingActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/StravaTheme.BottomSheetHost"
+            android:name="com.strava.reporting.confirmation.ReportingConfirmationActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/StravaTheme.BottomSheetHost"
+            android:name="com.strava.sharing.view.ShareSheetActivity"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/StravaLightboxActivityTheme"
+            android:name="com.strava.sharing.activity.ActivitySharingActivity"
+            android:screenOrientation="portrait"/>
+        <activity android:name="com.strava.sharing.view.PostableClubsListModularActivity"/>
+        <activity android:name="com.strava.sharing.polylinedemo.PolylineDemoActivity"/>
+        <activity
+            android:theme="@style/StravaTheme.DeeplinkLaunchScreen"
+            android:name="com.strava.competitions.CompetitionsIntentCatcherActivity"
+            android:exported="true">
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:pathPrefix="/competitions"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="competitions"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:label="@string/competition_detail_title_v2"
+            android:name="com.strava.competitions.detail.CompetitionDetailActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:label="@string/create_competition_select_type_title"
+            android:name="com.strava.competitions.create.CreateCompetitionActivity"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:label="@string/competition_settings_title"
+            android:name="com.strava.competitions.settings.CompetitionSettingsActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:label="@string/competition_edit_screen_title"
+            android:name="com.strava.competitions.settings.edit.EditCompetitionActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:label="@string/competition_rules_screen_title"
+            android:name="com.strava.competitions.settings.rules.CompetitionRulesActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:label=""
+            android:name="com.strava.competitions.templates.CompetitionTemplateActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.competitions.medialist.CompetitionMediaListActivity"
+            android:screenOrientation="portrait"/>
+        <service
+            android:name="com.strava.recording.StravaActivityService"
+            android:enabled="true"
+            android:foregroundServiceType="location"/>
+        <service
+            android:name="com.strava.recording.RestartRecordingJobService"
+            android:permission="android.permission.BIND_JOB_SERVICE"
+            android:exported="false"/>
+        <activity
+            android:label="@string/athlete_management_title"
+            android:name="com.strava.athletemanagement.AthleteManagementActivity"
+            android:exported="false"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="athlete-management"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.strava.athleteselection.ui.AthleteSelectionActivity"
+            android:exported="false"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="athlete-selection"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.strava.featureswitchtools.experiments.OverrideExperimentCohortActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/StravaPreferenceTheme"
+            android:name="com.strava.featureswitchtools.ManageFeatureSwitchActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="keyboardHidden"/>
+        <activity
+            android:theme="@style/StravaTheme.YearInSport"
+            android:name="com.strava.yearinsport.ui.YearInSportComposeActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.yearinsport.share.YearInSportShareActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.yearinsport.share.CustomizeActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.photos.picker.MediaPickerActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.photos.categorypicker.GalleryCategoryPickerActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/StravaTheme.Translucent"
+            android:name="com.strava.photos.GalleryPreviewActivity"
+            android:screenOrientation="unspecified"/>
+        <activity
+            android:name="com.strava.photos.PhotoLightboxEditCaptionActivity"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize|stateVisible"/>
+        <activity
+            android:name="com.strava.photos.fullscreen.FullscreenMediaActivity"
+            android:screenOrientation="sensor"
+            android:configChanges="screenSize|orientation"/>
+        <activity
+            android:name="com.strava.photos.medialist.AthleteFullscreenMediaActivity"
+            android:configChanges="screenSize|orientation"/>
+        <activity
+            android:name="com.strava.photos.medialist.UnpaginatedFullscreenMediaActivity"
+            android:configChanges="screenSize|orientation"/>
+        <activity
+            android:name="com.strava.feedback.survey.FeedbackSurveyActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="keyboardHidden"/>
+        <activity
+            android:theme="@style/StravaTheme.DeeplinkLaunchScreen"
+            android:name="com.strava.feedback.FeedbackIntentCatcherActivity"
+            android:exported="true">
+            <intent-filter>
+                <data android:scheme="strava"/>
+                <data android:host="feedback"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:label="@string/add_gear_button_label"
+            android:name="com.strava.gear.add.AddGearActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.gear.list.AthleteGearActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.gear.retire.RetiredGearListActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.gear.edit.shoes.EditShoesActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:label="@string/edit_bike_title"
+            android:name="com.strava.gear.edit.bike.EditBikeActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.invites.ui.InviteActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="keyboardHidden"
+            android:windowSoftInputMode="adjustPan"/>
+        <activity
+            android:name="com.strava.modularframeworkui.screen.ModularUiActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/StravaTheme.BottomSheetHost"
+            android:name="com.strava.modularframeworkui.sheet.ModularUiBottomSheetActivity"
+            android:screenOrientation="unspecified"/>
+        <activity
+            android:theme="@style/StravaTheme.DeeplinkLaunchScreen"
+            android:name="com.strava.modularframeworkui.sheet.ModularSheetIntentCatcherActivity"
+            android:exported="true">
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="app.strava.com"/>
+                <data android:host="www.strava.com"/>
+                <data android:host="strava.com"/>
+                <data android:pathPrefix="/modular-sheet"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="modular-sheet"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:label="@string/empty_string"
+            android:name="com.strava.monthlystats.MonthlyStatsActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="monthly-stats"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.strava.monthlystats.share.ShareActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.nettools.NetworkSettingsActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="keyboardHidden"/>
+        <activity
+            android:name="com.strava.nettools.canaries.ServiceCanaryListActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.nettools.canaries.ServiceCanaryConfigurationActivity"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:name="com.strava.nettools.NetworkLogActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="keyboardHidden"/>
+        <activity
+            android:name="com.strava.nettools.NetworkLogDetailActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="keyboardHidden"/>
+        <activity android:name="com.strava.nettools.language.OverrideLanguageHeaderActivity"/>
+        <activity
+            android:label="@string/empty_string"
+            android:name="com.strava.search.ui.SearchActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="activity-search"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.strava.celebrations.view.CelebrationActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.strengthtraining.musclegroupselection.MuscleGroupSelectionActivity"
+            android:exported="false"/>
+        <provider
+            android:name="com.strava.sharinginterface.SharingFileProvider"
+            android:exported="false"
+            android:authorities="@string/sharing_fileprovider_name"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/sharing_file_provider_paths"/>
+        </provider>
+        <activity
+            android:theme="@style/StravaTheme.Translucent"
+            android:name="com.strava.sharinginterface.CopyLinkToClipboardActivity"
+            android:screenOrientation="unspecified"
+            android:noHistory="true"/>
+        <activity
+            android:theme="@style/StravaTheme.Translucent"
+            android:name="com.strava.sharinginterface.CopyMediaToClipboardActivity"
+            android:screenOrientation="unspecified"
+            android:noHistory="true"/>
+        <activity
+            android:theme="@style/StravaTheme.Translucent"
+            android:name="com.strava.sharinginterface.media.ExportFileActivity"
+            android:screenOrientation="unspecified"
+            android:noHistory="true"/>
+        <activity
+            android:label="@string/athlete_search_qr"
+            android:name="com.strava.sharinginterface.qr.QRActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.strava.modularframework.tools.DebugToolsActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="keyboardHidden"/>
+        <activity
+            android:theme="@style/StravaTheme.TranslucentDimmed"
+            android:label="@string/empty_string"
+            android:name="com.strava.view.dialog.activitylist.ActivityListActivity"
+            android:screenOrientation="unspecified"/>
+        <activity
+            android:name="com.strava.googlefit.GoogleFitConnectActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <data
+                    android:scheme="strava"
+                    android:host="google-fit-connect"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <receiver
+            android:name="com.strava.notifications.NotificationSwipedReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.strava.notifications.PushNotificationManager.NOTIFICATION_DISMISSED"/>
+            </intent-filter>
+        </receiver>
+        <activity
+            android:theme="@style/StravaTheme"
+            android:name="com.strava.trainingplans.ui.TrainingPlansActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:scheme="strava"/>
+                <data android:host="runna-training-plans"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <service
+            android:name="com.strava.notificationsgcm.StravaMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <activity
+            android:name="com.strava.photoutils.cropping.PhotoCropActivity"
+            android:screenOrientation="portrait"/>
+        <receiver
+            android:name="com.strava.androidextensions.web.CopyToClipBoardBroadcastReceiver"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/StravaTheme.DeeplinkLaunchScreen"
+            android:name="com.strava.iterable.IterableNotificationsActivity"
+            android:noHistory="true"/>
+        <service
+            android:name="com.strava.iterable.IterableNotificationTrackingService"
+            android:permission="android.permission.BIND_JOB_SERVICE"
+            android:exported="true"/>
+        <activity
+            android:name="com.strava.facebook.FacebookPermissionsStubActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="keyboardHidden"/>
+        <activity
+            android:theme="@style/StreamUi.AttachmentGallery"
+            android:name="io.getstream.chat.android.ui.feature.gallery.AttachmentGalleryActivity"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/StreamUi.MediaActivity"
+            android:name="io.getstream.chat.android.ui.feature.gallery.AttachmentMediaActivity"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/StreamUi.AttachmentActivity"
+            android:name="io.getstream.chat.android.ui.feature.gallery.AttachmentActivity"
+            android:exported="false"/>
+        <activity
+            android:name="io.getstream.chat.android.ui.feature.channels.ChannelListActivity"
+            android:exported="false"/>
+        <activity
+            android:name="io.getstream.chat.android.ui.feature.messages.MessageListActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"/>
+        <meta-data
+            android:name="io.sentry.environment"
+            android:value="beta"/>
+        <meta-data
+            android:name="io.sentry.auto-init"
+            android:value="false"/>
+        <meta-data
+            android:name="io.sentry.feedback.use-sentry-user"
+            android:value="true"/>
+        <activity
+            android:theme="@style/BillingProxy"
+            android:name="com.android.billingclient.api.ProxyBillingActivity"
+            android:exported="false"
+            android:configChanges="screenSize|screenLayout|orientation|keyboardHidden|keyboard"/>
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"/>
+        <service
+            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+            android:exported="true"
+            android:visibleToInstantApps="true"/>
+        <receiver
+            android:name="zendesk.support.DeepLinkingBroadcastReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="zendesk.support"/>
+            </intent-filter>
+        </receiver>
+        <provider
+            android:name="zendesk.support.SupportSdkStartupProvider"
+            android:enabled="true"
+            android:exported="false"
+            android:authorities="com.strava.zendesk.support.SupportSdkStartupProvider"/>
+        <activity android:name="com.facebook.CustomTabMainActivity"/>
+        <service
+            android:name="com.google.firebase.components.ComponentDiscoveryService"
+            android:exported="false"
+            android:directBootAware="true">
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.analytics.ktx.FirebaseAnalyticsLegacyRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <receiver
+            android:name="com.google.android.gms.measurement.AppMeasurementReceiver"
+            android:enabled="true"
+            android:exported="false"/>
+        <service
+            android:name="com.google.android.gms.measurement.AppMeasurementService"
+            android:enabled="true"
+            android:exported="false"/>
+        <service
+            android:name="com.google.android.gms.measurement.AppMeasurementJobService"
+            android:permission="android.permission.BIND_JOB_SERVICE"
+            android:enabled="true"
+            android:exported="false"/>
+        <property
+            android:name="android.adservices.AD_SERVICES_CONFIG"
+            android:resource="@xml/ga_ad_services_config"/>
+        <meta-data
+            android:name="com.google.gms.fitness.sdk.version"
+            android:value="21.1.0"/>
+        <meta-data
+            android:name="com.google.android.play.billingclient.version"
+            android:value="7.0.0"/>
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.android.billingclient.api.ProxyBillingActivityV2"
+            android:exported="false"
+            android:configChanges="screenSize|screenLayout|orientation|keyboardHidden|keyboard"/>
+        <receiver
+            android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+            android:permission="com.google.android.c2dm.permission.SEND"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+            </intent-filter>
+            <meta-data
+                android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED"
+                android:value="true"/>
+        </receiver>
+        <service
+            android:name="com.google.firebase.messaging.FirebaseMessagingService"
+            android:exported="false"
+            android:directBootAware="true">
+            <intent-filter android:priority="-500">
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <activity
+            android:theme="@android:style/Theme.NoDisplay"
+            android:name="androidx.core.google.shortcuts.TrampolineActivity"
+            android:exported="true"
+            android:noHistory="true">
+            <intent-filter>
+                <action android:name="androidx.core.content.pm.SHORTCUT_LISTENER"/>
+            </intent-filter>
+            <meta-data
+                android:name="androidx.core.content.pm.shortcut_listener_impl"
+                android:value="androidx.core.google.shortcuts.ShortcutInfoChangeListenerImpl"/>
+        </activity>
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+            android:exported="false"/>
+        <provider
+            android:name="com.google.firebase.provider.FirebaseInitProvider"
+            android:exported="false"
+            android:authorities="com.strava.firebaseinitprovider"
+            android:initOrder="100"
+            android:directBootAware="true"/>
+        <activity
+            android:theme="@style/Theme.AppCompat.DayNight.NoActionBar"
+            android:name="io.getstream.chat.android.ui.common.feature.documents.AttachmentDocumentActivity"
+            android:exported="false"/>
+        <provider
+            android:name="io.getstream.chat.android.ui.common.StreamFileProvider"
+            android:exported="false"
+            android:authorities="com.strava.streamfileprovider"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/stream_filepaths"/>
+        </provider>
+        <provider
+            android:name="io.getstream.android.push.delegate.AndroidPushDelegateProvider"
+            android:exported="false"
+            android:authorities="com.strava.io.getstream.android.push">
+            <meta-data
+                android:name="io.getstream.chat.android.client.notifications.ChatPushDelegate"
+                android:value="io.getstream.android.push.PushDelegate"/>
+        </provider>
+        <receiver
+            android:name="io.getstream.chat.android.client.receivers.NotificationMessageReceiver"
+            android:enabled="true"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="io.getstream.chat.android.READ"/>
+                <action android:name="io.getstream.chat.android.REPLY"/>
+            </intent-filter>
+        </receiver>
+        <service
+            android:name="androidx.work.impl.foreground.SystemForegroundService"
+            android:enabled="@bool/enable_system_foreground_service_default"
+            android:exported="false"
+            android:directBootAware="false"
+            android:foregroundServiceType="shortService"/>
+        <service
+            android:name="androidx.room.MultiInstanceInvalidationService"
+            android:exported="false"
+            android:directBootAware="true"/>
+        <activity
+            android:theme="@android:style/Theme.NoDisplay"
+            android:name="androidx.glance.appwidget.action.ActionTrampolineActivity"
+            android:enabled="true"
+            android:exported="false"
+            android:excludeFromRecents="true"/>
+        <activity
+            android:theme="@style/Widget.Glance.AppWidget.CallbackTrampoline"
+            android:name="androidx.glance.appwidget.action.InvisibleActionTrampolineActivity"
+            android:enabled="true"
+            android:exported="false"
+            android:taskAffinity="androidx.glance.appwidget.ListAdapterCallbackTrampoline"
+            android:launchMode="singleInstance"
+            android:noHistory="true"/>
+        <receiver
+            android:name="androidx.glance.appwidget.action.ActionCallbackBroadcastReceiver"
+            android:enabled="true"
+            android:exported="false"/>
+        <receiver
+            android:name="androidx.glance.appwidget.UnmanagedSessionReceiver"
+            android:enabled="true"
+            android:exported="false"/>
+        <receiver
+            android:name="androidx.glance.appwidget.MyPackageReplacedReceiver"
+            android:enabled="true"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+            </intent-filter>
+        </receiver>
+        <service
+            android:name="androidx.glance.appwidget.GlanceRemoteViewsService"
+            android:permission="android.permission.BIND_REMOTEVIEWS"
+            android:exported="true"/>
+        <service
+            android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"
+            android:enabled="@bool/enable_system_alarm_service_default"
+            android:exported="false"
+            android:directBootAware="false"/>
+        <service
+            android:name="androidx.work.impl.background.systemjob.SystemJobService"
+            android:permission="android.permission.BIND_JOB_SERVICE"
+            android:enabled="@bool/enable_system_job_service_default"
+            android:exported="true"
+            android:directBootAware="false"/>
+        <receiver
+            android:name="androidx.work.impl.utils.ForceStopRunnable.BroadcastReceiver"
+            android:enabled="true"
+            android:exported="false"
+            android:directBootAware="false"/>
+        <receiver
+            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy.BatteryChargingProxy"
+            android:enabled="false"
+            android:exported="false"
+            android:directBootAware="false">
+            <intent-filter>
+                <action android:name="android.intent.action.ACTION_POWER_CONNECTED"/>
+                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy.BatteryNotLowProxy"
+            android:enabled="false"
+            android:exported="false"
+            android:directBootAware="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BATTERY_OKAY"/>
+                <action android:name="android.intent.action.BATTERY_LOW"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy.StorageNotLowProxy"
+            android:enabled="false"
+            android:exported="false"
+            android:directBootAware="false">
+            <intent-filter>
+                <action android:name="android.intent.action.DEVICE_STORAGE_LOW"/>
+                <action android:name="android.intent.action.DEVICE_STORAGE_OK"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy.NetworkStateProxy"
+            android:enabled="false"
+            android:exported="false"
+            android:directBootAware="false">
+            <intent-filter>
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+            android:enabled="false"
+            android:exported="false"
+            android:directBootAware="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.TIME_SET"/>
+                <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
+            android:enabled="@bool/enable_system_alarm_service_default"
+            android:exported="false"
+            android:directBootAware="false">
+            <intent-filter>
+                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+            android:permission="android.permission.DUMP"
+            android:enabled="true"
+            android:exported="true"
+            android:directBootAware="false">
+            <intent-filter>
+                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS"/>
+            </intent-filter>
+        </receiver>
+        <service
+            android:name="androidx.health.platform.client.impl.sdkservice.HealthDataSdkService"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="androidx.health.platform.client.ACTION_BIND_SDK_SERVICE"/>
+            </intent-filter>
+        </service>
+        <provider
+            android:name="zendesk.support.guide.GuideSdkStartupProvider"
+            android:enabled="true"
+            android:exported="false"
+            android:authorities="com.strava.zendesk.support.GuideSdkStartupProvider"/>
+        <uses-library
+            android:name="androidx.window.extensions"
+            android:required="false"/>
+        <uses-library
+            android:name="androidx.window.sidecar"
+            android:required="false"/>
+        <meta-data
+            android:name="hostAppId"
+            android:value="com.strava"/>
+        <activity
+            android:name="zendesk.classic.messaging.MessagingActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"/>
+        <provider
+            android:name="io.sentry.android.core.SentryInitProvider"
+            android:exported="false"
+            android:authorities="com.strava.SentryInitProvider"/>
+        <provider
+            android:name="io.sentry.android.core.SentryPerformanceProvider"
+            android:exported="false"
+            android:authorities="com.strava.SentryPerformanceProvider"
+            android:initOrder="200"/>
+        <provider
+            android:name="com.facebook.internal.FacebookInitProvider"
+            android:exported="false"
+            android:authorities="com.strava.FacebookInitProvider"/>
+        <receiver
+            android:name="com.facebook.CurrentAccessTokenExpirationBroadcastReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.facebook.sdk.ACTION_CURRENT_ACCESS_TOKEN_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="com.facebook.AuthenticationTokenManager.CurrentAuthenticationTokenChangedBroadcastReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.facebook.sdk.ACTION_CURRENT_AUTHENTICATION_TOKEN_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <provider
+            android:name="zendesk.core.MediaFileProvider"
+            android:exported="false"
+            android:authorities="com.strava.zendesk.sdk.user.attachments"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/zendesk_user_attachments"/>
+        </provider>
+        <uses-library
+            android:name="android.ext.adservices"
+            android:required="false"/>
+        <service
+            android:name="androidx.core.widget.RemoteViewsCompatService"
+            android:permission="android.permission.BIND_REMOTEVIEWS"/>
+        <profileable android:shell="true"/>
+        <receiver
+            android:name="com.mapbox.common.location.LocationUpdatesReceiver"
+            android:enabled="true"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.mapbox.common.location.LocationUpdatesReceiver.ACTION_PROCESS_LOCATION_UPDATES"/>
+            </intent-filter>
+        </receiver>
+        <service
+            android:name="com.mapbox.common.LifecycleService"
+            android:exported="false"/>
+        <provider
+            android:name="com.squareup.picasso.PicassoProvider"
+            android:exported="false"
+            android:authorities="com.strava.com.squareup.picasso"/>
+        <receiver
+            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+            android:permission="android.permission.DUMP"
+            android:enabled="true"
+            android:exported="true"
+            android:directBootAware="false">
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
+            </intent-filter>
+        </receiver>
+        <service
+            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+            android:exported="false">
+            <meta-data
+                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+                android:value="cct"/>
+        </service>
+        <service
+            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+            android:permission="android.permission.BIND_JOB_SERVICE"
+            android:exported="false"/>
+        <receiver
+            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/Theme.PlayCore.Transparent"
+            android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+            android:exported="false"
+            android:stateNotNeeded="true"/>
+        <meta-data
+            android:name="io.sentry.gradle-plugin-integrations"
+            android:value="AppStartInstrumentation,ComposeInstrumentation,DatabaseInstrumentation,FileIOInstrumentation,LogcatInstrumentation"/>
+    </application>
+</manifest>

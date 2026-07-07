@@ -1,0 +1,21 @@
+# This directory is a reverse-engineered (decompiled) Android APK, not authored
+# source. We version ONLY the genuine project scaffolding files that are not
+# derived: build.gradle and AndroidManifest.xml. All decompiled/derived
+# artifacts (java, resources, native libs, assets, metadata) are ignored.
+
+# Ignore the entire decompiled tree, except the app manifest.
+src/
+!src/main/AndroidManifest.xml
+
+# Root project file (build.gradle) and manifest are kept (not ignored).
+
+# Build output
+build/
+*.apk
+*.aar
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
